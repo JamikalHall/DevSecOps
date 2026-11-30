@@ -34,6 +34,6 @@ This was inspired by [Michael Cade's 90 Days of DevOps](https://github.com/Micha
 
 [Day Ten: Getting familiar with Go!](https://github.com/JamikalHall/DevSecOps/blob/main/2025/Days/DSO-10.md)
 
-###LearntoCloud.guide Curriculum
+### LearntoCloud.guide Curriculum
 
 [Day Eleven: Refresher](https://github.com/JamikalHall/DevSecOps/blob/main/2025/Days/dso-11.md)
